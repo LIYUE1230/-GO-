@@ -1,0 +1,62 @@
+:root {
+  /* HORIZON 风格：主色紫 + 浅蓝 */
+  --color-primary: #7928ca;
+  --color-primary-hover: #9f4ae0;
+  --color-primary-light: #e9d5ff;
+  --color-accent: #3182ce;
+  --color-accent-light: #bee3f8;
+
+  /* 中性色 - 白底为主 */
+  --color-bg: #f4f7fa;
+  --color-bg-elevated: #ffffff;
+  --color-border: #e2e8f0;
+  --color-border-light: #edf2f7;
+
+  /* 文字 */
+  --color-text: #2d3748;
+  --color-text-secondary: #4a5568;
+  --color-text-tertiary: #718096;
+  --color-text-placeholder: #a0aec0;
+
+  /* 侧边栏 - 白色背景（HORIZON 风格） */
+  --sidebar-bg: #ffffff;
+  --sidebar-text: #4a5568;
+  --sidebar-text-active: #7928ca;
+  --sidebar-hover: #f7fafc;
+
+  /* 状态色 */
+  --color-success: #48bb78;
+  --color-warning: #ecc94b;
+  --color-danger: #fc8181;
+  --color-info: #3182ce;
+
+  /* 图表色 - 紫 + 浅蓝 */
+  --chart-1: #7928ca;
+  --chart-2: #3182ce;
+  --chart-3: #805ad5;
+  --chart-4: #63b3ed;
+  --chart-5: #b794f4;
+  --chart-6: #90cdf4;
+
+  /* 圆角 - 更圆 */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+
+  /* 间距 */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+
+  /* 阴影 - 柔和 */
+  --shadow-sm: 0 2px 4px rgba(121, 40, 202, 0.04);
+  --shadow-md: 0 4px 14px rgba(121, 40, 202, 0.06);
+  --shadow-lg: 0 10px 28px rgba(121, 40, 202, 0.08);
+
+  /* 布局 */
+  --sidebar-width: 260px;
+  --header-height: 64px;
+}

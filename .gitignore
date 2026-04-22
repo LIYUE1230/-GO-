@@ -1,0 +1,35 @@
+# 编译产物
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# 测试产物
+*.test
+*.out
+
+# 运行时数据库文件（遗留 SQLite）
+*.db
+
+# 敏感配置（复制 config/config.yaml.example 并填写真实值）
+config/config.yaml
+
+# 前端依赖
+web/frontend/node_modules/
+
+# 前端构建产物（可选：如果不想把 dist 推上去则保留此行）
+# web/frontend/dist/
+
+# IDE / 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Go workspace
+go.work
+go.work.sum

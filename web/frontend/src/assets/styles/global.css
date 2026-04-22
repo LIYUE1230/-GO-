@@ -1,0 +1,112 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 14px;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  color: var(--color-text);
+  background: var(--color-bg);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+#app {
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* 全局卡片 - 白底、圆角、柔和阴影 */
+.el-card {
+  border-radius: var(--radius-lg) !important;
+  border: 1px solid var(--color-border-light) !important;
+  box-shadow: var(--shadow-sm) !important;
+  background: var(--color-bg-elevated) !important;
+}
+
+.el-card__header {
+  font-weight: 600;
+  font-size: 15px;
+  color: var(--color-text);
+  padding: var(--space-md) var(--space-lg) !important;
+  border-bottom: 1px solid var(--color-border-light) !important;
+}
+
+.el-card__body {
+  padding: var(--space-lg) !important;
+}
+
+/* 表格 */
+.el-table {
+  font-size: 13px !important;
+  --el-table-border-color: var(--color-border-light) !important;
+  --el-table-header-bg-color: #fafbfc !important;
+}
+
+.el-table th.el-table__cell {
+  background: #fafbfc !important;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+.el-table--striped .el-table__body tr.el-table__row--striped td {
+  background: #fafbfc !important;
+}
+
+.el-table td.el-table__cell,
+.el-table th.el-table__cell {
+  border-color: var(--color-border-light) !important;
+}
+
+/* 按钮 - 主色紫 */
+.el-button--primary {
+  --el-button-bg-color: var(--color-primary) !important;
+  --el-button-border-color: var(--color-primary) !important;
+  border-radius: var(--radius-md) !important;
+}
+
+.el-button--primary:hover {
+  --el-button-bg-color: var(--color-primary-hover) !important;
+  --el-button-border-color: var(--color-primary-hover) !important;
+}
+
+/* 输入框 - 圆角 */
+.el-input__wrapper {
+  border-radius: var(--radius-md) !important;
+  box-shadow: 0 0 0 1px var(--color-border) inset !important;
+}
+
+.el-input__wrapper:hover {
+  box-shadow: 0 0 0 1px var(--color-text-tertiary) inset !important;
+}
+
+.el-input__wrapper.is-focus {
+  box-shadow: 0 0 0 2px var(--color-primary-light) inset !important;
+}
+
+/* 页面容器 */
+.page-container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: var(--space-lg);
+}
+
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-lg);
+  flex-wrap: wrap;
+  gap: var(--space-md);
+}
+
+.page-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--color-text);
+}

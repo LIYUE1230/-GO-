@@ -1,0 +1,22 @@
+# 监控服务配置
+# 复制此文件为 config.yaml 并填写真实配置
+server:
+  port: 8080
+  mode: release   # debug / release
+
+database:
+  driver: mysql
+  host: 127.0.0.1
+  port: 3306
+  user: root
+  password: "your_password"
+  name: cloud_monitor
+
+collector:
+  interval_sec: 5    # 采集间隔（秒）
+  retry_times: 3     # SSH 采集失败重试次数
+
+analyzer:
+  cpu_threshold: 90      # CPU 默认告警阈值（%）
+  memory_threshold: 90   # 内存默认告警阈值（%）
+  disk_threshold: 10     # 磁盘剩余空间默认告警阈值（%）
